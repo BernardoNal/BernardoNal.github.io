@@ -6,6 +6,7 @@
   <meta name="description" content="Estudo de caso do Money Control, plataforma pessoal de organização financeira e acompanhamento de investimentos." />
   <title>Money Control — Bernardo Carvalho</title>
   <link rel="stylesheet" href="../styles.css" />
+  <script src="../script.js" defer></script>
 </head>
 <body>
   <div
@@ -22,15 +23,20 @@
 
   <header class="site-header">
     <a class="brand" href="../index.html#top" aria-label="Início">BC</a>
-    <nav class="nav" aria-label="Navegação principal">
-      <a href="../index.html#top">Início</a>
-      <a href="#sobre">Sobre</a>
-      <a href="#funcionalidades">Funcionalidades</a>
-      <a href="#contribuicoes">Contribuições</a>
-      <a href="#qualidade">Qualidade</a>
-      <a href="#tecnologias">Tecnologias</a>
-    </nav>
-    <a class="button button-small" href="../index.html#projetos">Portfólio <span>↗</span></a>
+    <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="header-links" hidden>
+      <span aria-hidden="true"></span>
+    </button>
+    <div class="header-links" id="header-links">
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="../index.html#top">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#funcionalidades">Funcionalidades</a>
+        <a href="#contribuicoes">Contribuições</a>
+        <a href="#qualidade">Qualidade</a>
+        <a href="#tecnologias">Tecnologias</a>
+      </nav>
+      <a class="button button-small" href="../index.html#projetos">Portfólio <span>↗</span></a>
+    </div>
   </header>
 
   <main>
@@ -233,6 +239,5 @@
     </div>
   </footer>
 
-  <script src="../script.js"></script>
 </body>
 </html>

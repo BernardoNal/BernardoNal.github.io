@@ -1,15 +1,47 @@
-// Interações leves do MVP. O conteúdo dos projetos será refinado nas próximas etapas.
-document.querySelectorAll('a[href^="#"]').forEach(link => {
-  link.addEventListener('click', event => {
-    const target = document.querySelector(link.getAttribute('href'));
-    if (target) {
-      event.preventDefault();
-      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+function initNavigation() {
+  const header = document.querySelector(".site-header");
+  const toggle = header.querySelector(".menu-toggle");
+  const links = header.querySelector(".header-links");
+  const mobile = window.matchMedia("(max-width: 900px)");
+
+  function isOpen() {
+    return toggle.getAttribute("aria-expanded") === "true";
+  }
+
+  function setOpen(open) {
+    toggle.setAttribute("aria-expanded", String(open));
+  }
+
+  function resetMenu() {
+    const focusInLinks = links.contains(document.activeElement);
+    const focusOnToggle = document.activeElement === toggle;
+    setOpen(false);
+    toggle.hidden = !mobile.matches;
+    if (mobile.matches && focusInLinks) toggle.focus();
+    if (!mobile.matches && focusOnToggle) links.querySelector("a").focus();
+  }
+
+  resetMenu();
+  mobile.addEventListener("change", resetMenu);
+  toggle.addEventListener("click", () => setOpen(!isOpen()));
+
+  document.addEventListener("click", (event) => {
+    if (isOpen() && !toggle.contains(event.target)) setOpen(false);
+  });
+
+  document.addEventListener("focusin", (event) => {
+    if (isOpen() && !header.contains(event.target)) setOpen(false);
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && isOpen()) {
+      setOpen(false);
+      toggle.focus();
     }
   });
-});
+}
 
-document.addEventListener("DOMContentLoaded", () => {
+function initLightbox() {
   const lightbox = document.querySelector("#image-lightbox");
 
   if (!lightbox) return;
@@ -49,4 +81,7 @@ document.addEventListener("DOMContentLoaded", () => {
       closeLightbox();
     }
   });
-});
+}
+
+initNavigation();
+initLightbox();
