@@ -7,41 +7,46 @@
   <meta name="description" content="Estudo de caso do MyChemicals, sistema de gestão de produtos químicos agrícolas." />
   <title>MyChemicals — Bernardo Carvalho</title>
   <link rel="stylesheet" href="../styles.css" />
+  <script src="../script.js" defer></script>
 </head>
-<div
-  class="lightbox"
-  id="image-lightbox"
-  role="dialog"
-  aria-modal="true"
-  aria-label="Visualização ampliada da imagem"
-  hidden
->
-  <button
-    class="lightbox-close"
-    type="button"
-    aria-label="Fechar imagem"
-  >
-    &times;
-  </button>
-
-  <img class="lightbox-image" src="" alt="" />
-</div>
-
-<script src="../script.js"></script>
 <body>
+  <div
+    class="lightbox"
+    id="image-lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Visualização ampliada da imagem"
+    hidden
+  >
+    <button
+      class="lightbox-close"
+      type="button"
+      aria-label="Fechar imagem"
+    >
+      &times;
+    </button>
+
+    <img class="lightbox-image" src="" alt="" />
+  </div>
+
   <header class="site-header">
     <a class="brand" href="../index.html#top" aria-label="Início">BC</a>
-    <nav class="nav" aria-label="Navegação principal">
-      <a href="../index.html#top">Início</a>
-      <a href="#sobre">Sobre</a>
-      <a href="#funcionalidades">Funcionalidades</a>
-      <a href="#contribuicoes">Contribuições</a>
-      <a href="#tecnologias">Tecnologias</a>
-      <a href="#aprendizados">Aprendizados</a>
-    </nav>
-    <a class="button button-small" href="../index.html#projetos">
-      Portfólio <span>↗</span>
-    </a>
+    <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="header-links" hidden>
+      <span aria-hidden="true"></span>
+    </button>
+    <div class="header-links" id="header-links">
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="../index.html#top">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#funcionalidades">Funcionalidades</a>
+        <a href="#contribuicoes">Contribuições</a>
+        <a href="#tecnologias">Tecnologias</a>
+        <a href="#aprendizados">Aprendizados</a>
+      </nav>
+      <a class="button button-small" href="../index.html#projetos">
+        Portfólio <span>↗</span>
+      </a>
+    </div>
   </header>
 
   <main>

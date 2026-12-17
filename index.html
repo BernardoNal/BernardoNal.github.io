@@ -6,18 +6,24 @@
   <meta name="description" content="Portfólio de Bernardo Carvalho — Desenvolvedor Full Stack com foco em Backend." />
   <title>Bernardo Carvalho — Desenvolvedor Full Stack</title>
   <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header class="site-header">
     <a class="brand" href="#top" aria-label="Início">BC</a>
-    <nav class="nav" aria-label="Navegação principal">
-      <a href="#sobre">Sobre</a>
-      <a href="#projetos">Projetos</a>
-      <a href="#experiencia">Experiência</a>
-      <a href="#tecnologias">Tecnologias</a>
-      <a href="#contato">Contato</a>
-    </nav>
-    <a class="button button-small" href="#contato">Contato <span>↗</span></a>
+    <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="header-links" hidden>
+      <span aria-hidden="true"></span>
+    </button>
+    <div class="header-links" id="header-links">
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#tecnologias">Tecnologias</a>
+        <a class="desktop-contact" href="#contato">Contato</a>
+      </nav>
+      <a class="button button-small" href="#contato">Contato <span>↗</span></a>
+    </div>
   </header>
 
   <main id="top">
@@ -155,6 +161,5 @@
       <a href="https://github.com/BernardoNal" target="_blank" rel="noopener noreferrer"><span>GitHub</span><b>BernardoNal</b></a>
     </div>
   </footer>
-  <script src="script.js"></script>
 </body>
 </html>
