@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 230">
+  <title>Calendário com datas e horários de reserva</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#1d2149"/>
+      <stop offset="1" stop-color="#523787"/>
+    </linearGradient>
+    <pattern id="days" width="28" height="26" patternUnits="userSpaceOnUse">
+      <rect width="20" height="17" rx="4" fill="#bbbfed"/>
+    </pattern>
+  </defs>
+  <rect width="560" height="230" fill="url(#bg)"/>
+  <g fill="none" stroke="#baa1fa">
+    <circle cx="280" cy="115" r="148" opacity=".3"/>
+    <circle cx="280" cy="115" r="192" stroke-dasharray="3 9" opacity=".5"/>
+    <path d="M58 113H502" stroke-dasharray="4 6"/>
+  </g>
+  <rect x="174" y="45" width="200" height="150" rx="16" fill="#1a2149"/>
+  <rect x="180" y="38" width="200" height="150" rx="16" fill="#edf0ff"/>
+  <path d="M180 79V54q0-16 16-16h168q16 0 16 16v25Z" fill="#9474f6"/>
+  <path d="M222 29v24m116-24v24" stroke="#e0d9ff" stroke-width="9" stroke-linecap="round"/>
+  <rect x="196" y="101" width="160" height="73" fill="url(#days)"/>
+  <rect x="224" y="104" width="48" height="17" rx="4" fill="#5965cf"/>
+  <rect x="280" y="130" width="48" height="17" rx="4" fill="#7961d5"/>
+  <circle cx="367" cy="156" r="40" fill="#29275d" stroke="#bfa7ff" stroke-width="6"/>
+  <path d="M367 131v25l17 10" fill="none" stroke="#c9f9ff" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="113" cy="113" r="7" fill="#9d9cff"/>
+  <circle cx="447" cy="113" r="7" fill="#d5bdff"/>
+</svg>
