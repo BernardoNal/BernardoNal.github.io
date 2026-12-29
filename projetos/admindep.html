@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Minha contribuição ao AdminDEP da UFS, do desenvolvimento em equipe do módulo de estágios à reengenharia do módulo de reserva de salas." />
+  <title>AdminDEP — Bernardo Carvalho</title>
+  <link rel="stylesheet" href="../styles.css" />
+  <script src="../script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html#top" aria-label="Início">BC</a>
+    <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="header-links" hidden>
+      <span aria-hidden="true"></span>
+    </button>
+    <div class="header-links" id="header-links">
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#modulos">Módulos</a>
+        <a href="#reengenharia">Reengenharia</a>
+        <a href="#tecnologias">Tecnologias</a>
+        <a href="#registros">Registros</a>
+      </nav>
+      <a class="button button-small" href="../index.html#projetos">Portfólio <span>↗</span></a>
+    </div>
+  </header>
+
+  <main class="admindep">
+    <section class="hero section">
+      <div class="hero-copy">
+        <p class="eyebrow">ESTUDO DE CASO · PROJETO ACADÊMICO</p>
+        <h1>AdminDEP</h1>
+        <h2>Gestão de departamentos acadêmicos</h2>
+        <p class="lead">Na Universidade Federal de Sergipe, trabalhei em dois módulos do AdminDEP. Primeiro, ajudei a equipe a desenvolver a gestão de estágios. Depois, reconstruí o módulo de reserva de salas no meu trabalho de conclusão de curso.</p>
+        <div class="tags">
+          <span>PHP</span><span>Laravel</span><span>Vue.js</span><span>MariaDB</span><span>Docker</span>
+        </div>
+        <div class="hero-actions">
+          <a class="button" href="https://admindep.dcomp.ufs.br/sobre" target="_blank" rel="noopener noreferrer">Conhecer a plataforma <span aria-hidden="true">↗</span></a>
+          <a class="button button-ghost" href="#registros">Ver registros <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <img class="admindep-art" src="../images/admindep/plataforma.svg" width="640" height="420" alt="Universidade conectada aos módulos de estágios e reserva de salas." />
+    </section>
+
+    <section id="sobre" class="section section-light admindep-context">
+      <div class="admindep-overview">
+        <div>
+          <div class="section-heading">
+            <div><p class="eyebrow">01 · CONTEXTO</p><h2>Sobre o projeto</h2></div>
+          </div>
+          <p>O Departamento de Computação da UFS criou o AdminDEP para reunir tarefas acadêmicas que envolvem alunos, professores e equipes de secretaria.</p>
+          <p>Na gestão de estágios, ajudei a transformar trocas de e-mails em solicitações que os alunos podem acompanhar. Na reserva de salas, meu desafio foi substituir uma biblioteca sem perder as funcionalidades que o módulo já oferecia.</p>
+        </div>
+        <ul class="admindep-facts" aria-label="Minha participação no AdminDEP">
+          <li><a href="#modulos"><strong>2</strong> módulos<span>Estágios e reserva de salas</span></a></li>
+          <li><a href="#registros"><strong>2</strong> registros no INPI<span>Participei como um dos criadores de ambos</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="modulos" class="section">
+      <div class="section-heading">
+        <div><p class="eyebrow">02 · MÓDULOS</p><h2>Minhas contribuições</h2></div>
+      </div>
+      <div class="project-grid admindep-grid">
+        <article class="project-card">
+          <img src="../images/admindep/estagios.svg" width="560" height="230" loading="lazy" alt="Documentos de estágio com marca de aprovação." />
+          <div class="project-body">
+            <p class="project-kicker">DESENVOLVIMENTO EM EQUIPE</p>
+            <h3>Gestão de estágios</h3>
+            <p>O módulo reúne oportunidades de estágio, documentos e decisões sobre as solicitações. Assim, o aluno pode consultar o andamento do processo desde o pedido inicial até o encerramento do estágio.</p>
+            <p>Trabalhei principalmente no backend, implementando operações de cadastro, consulta e atualização de registros. Também contribuí com a interface e tive meu primeiro contato com Docker para configurar o ambiente local da equipe.</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="../images/admindep/reservas.svg" width="560" height="230" loading="lazy" alt="Calendário com horários de reserva." />
+          <div class="project-body">
+            <p class="project-kicker">TRABALHO DE CONCLUSÃO DE CURSO</p>
+            <h3>Reserva de salas</h3>
+            <p>Meu TCC partiu de um módulo já existente. O desafio era substituir uma dependência de software e preservar as funcionalidades que permitiam organizar o uso das salas compartilhadas do departamento.</p>
+            <p>Conduzi a reengenharia individualmente, da análise da versão anterior à reconstrução da interface e do backend. Validei a nova versão com usuários e incorporei melhorias a partir das sugestões recebidas.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="reengenharia" class="section section-light">
+      <div class="section-heading">
+        <div><p class="eyebrow">03 · REENGENHARIA</p><h2>Como reconstruí o módulo</h2></div>
+      </div>
+      <p>A dificuldade foi entender quais comportamentos a biblioteca fornecia automaticamente e quais precisariam de uma implementação própria. Organizei o trabalho em quatro etapas.</p>
+      <ol class="admindep-steps">
+        <li><h3>Engenharia reversa</h3>Estudei o código existente e reproduzi os fluxos de uso para identificar o que a nova versão precisava preservar.</li>
+        <li><h3>Análise de dependências</h3>Identifiquei quais partes da interface e do processamento dependiam da biblioteca anterior.</li>
+        <li><h3>Reconstrução</h3>Recriei as interfaces com Vue.js e implementei no Laravel o processamento dos dados enviados pelos formulários.</li>
+        <li><h3>Validação</h3>Acompanhei a avaliação da nova versão por usuários e usei o retorno deles para ajustar as funcionalidades.</li>
+      </ol>
+    </section>
+
+    <section id="tecnologias" class="section">
+      <div class="section-heading">
+        <div><p class="eyebrow">04 · TECNOLOGIAS</p><h2>Ferramentas e métodos</h2></div>
+      </div>
+      <div class="admindep-tools">
+        <article>
+          <h3>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <ellipse cx="12" cy="5" rx="8" ry="3"/>
+              <path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/>
+            </svg>
+            Backend e dados
+          </h3>
+          <p>Implementei no Laravel as operações de cadastro e consulta dos estágios. Na reengenharia de reservas, estudei as relações entre as tabelas para adaptar o processamento dos formulários.</p>
+          <div class="tags"><span>PHP</span><span>Laravel</span><span>MariaDB</span></div>
+        </article>
+        <article>
+          <h3>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2"/>
+              <path d="M2 9h20M6 6.5h.5M10 6.5h.5M9 9v11"/>
+            </svg>
+            Interface e interação
+          </h3>
+          <p>Recriei em Vue.js as telas de reserva que a biblioteca anterior gerava. Trabalhei na apresentação dos dados e no envio das informações dos formulários ao backend.</p>
+          <div class="tags"><span>JavaScript</span><span>Vue.js</span><span>Node.js</span></div>
+        </article>
+        <article>
+          <h3>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m12 2 9 5v10l-9 5-9-5V7Zm0 20V12L3 7m9 5 9-5M7.5 4.5l9 5"/>
+            </svg>
+            Ambiente e versionamento
+          </h3>
+          <p>Configurei o ambiente local com Docker para seguir o mesmo padrão da equipe. Usamos Git e GitHub para integrar as contribuições dos desenvolvedores e resolver conflitos entre versões.</p>
+          <div class="tags"><span>Docker</span><span>Git</span><span>GitHub</span></div>
+        </article>
+        <article>
+          <h3>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="2"/>
+              <path d="M8 7v6m4-6v10m4-10v3"/>
+            </svg>
+            Planejamento e validação
+          </h3>
+          <p>Adaptei o Scrum ao trabalho individual do TCC. Organizei as tarefas em um quadro Kanban no GitHub e, a cada semana, revisei as entregas com minha orientadora e defini as próximas prioridades.</p>
+          <div class="tags"><span>Scrum</span><span>Kanban</span><span>GitHub Projects</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="registros" class="section section-light">
+      <div class="section-heading">
+        <div><p class="eyebrow">05 · INPI</p><h2>Registros de software</h2></div>
+      </div>
+      <p>A Universidade Federal de Sergipe é a titular dos dois registros. Meu nome consta entre os criadores de ambos os módulos nas publicações do Instituto Nacional da Propriedade Industrial.</p>
+      <div class="project-grid admindep-grid">
+        <article class="project-card">
+          <div class="project-body">
+            <p class="project-kicker">BR 51 2023 002643-3</p>
+            <h3>Módulo de Estágios</h3>
+            <a href="https://revistas.inpi.gov.br/pdf/Programa_de_computador2749.pdf#page=17" target="_blank" rel="noopener noreferrer">Consultar RPI 2749 (PDF, págs. 17–18) ↗</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-body">
+            <p class="project-kicker">BR 51 2023 002576-3</p>
+            <h3>Módulo de Reserva de Salas</h3>
+            <a href="https://revistas.inpi.gov.br/pdf/Programa_de_computador2748.pdf#page=9" target="_blank" rel="noopener noreferrer">Consultar RPI 2748 (PDF, págs. 9–10) ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="aprendizados" class="section">
+      <div class="section-heading">
+        <div><p class="eyebrow">06 · APRENDIZADOS</p><h2>Da colaboração à autonomia</h2></div>
+      </div>
+      <p>No módulo de estágios, aprendi como a padronização do ambiente facilita a colaboração. No TCC, precisei decidir por onde começar a reconstrução. Documentar o comportamento da versão anterior me deu uma referência para comparar as duas versões e discutir os resultados com os usuários.</p>
+      <a class="button" href="../index.html#projetos">Voltar aos projetos <span aria-hidden="true">←</span></a>
+    </section>
+  </main>
+
+  <footer id="contato" class="footer">
+    <div>
+      <p class="eyebrow">CONTATO</p>
+      <h2>Vamos conversar?</h2>
+      <p>Aberto a novas oportunidades e projetos interessantes.</p>
+    </div>
+    <div class="contact-links">
+      <a href="mailto:bernardo.acarv@gmail.com"><span>E-mail</span><b>bernardo.acarv@gmail.com</b></a>
+      <a href="https://www.linkedin.com/in/bernardo-carvalho-bac/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><b>Bernardo Carvalho</b></a>
+      <a href="https://github.com/BernardoNal" target="_blank" rel="noopener noreferrer"><span>GitHub</span><b>BernardoNal</b></a>
+    </div>
+  </footer>
+
+</body>
+</html>
